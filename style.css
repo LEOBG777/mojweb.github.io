@@ -1,0 +1,57 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f5f5f5;
+}
+
+.container {
+    max-width: 1440px;
+    margin: auto;
+}
+
+header {
+    background-color: #b8b48c;
+    text-align: center;
+    padding: 10px;
+    font-size: 24px;
+}
+
+.contact {
+    background-color: #4fc3e8;
+    text-align: center;
+    padding: 30px;
+    color: white;
+}
+
+.icons {
+    display: flex;
+    justify-content: center;
+    gap: 80px;
+    margin-top: 20px;
+}
+
+.icons i {
+    font-size: 80px;
+    cursor: pointer;
+    transition: transform 0.2s, color 0.2s;
+}
+
+.icons i:hover {
+    transform: scale(1.1);
+    color: #222;
+}
+
+.about {
+    background-color: #4a63e7;
+    color: white;
+    padding: 30px;
+}
+
+.about h2 {
+    text-align: center;
+}
+
+footer {
+    background-color: #3a1ba8;
+    height: 60px;
+}
